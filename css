@@ -1,1 +1,49 @@
+h1{
+    color: #6B3E26
+    
+       
 
+hightlight{
+    background-color:#6B3E26; 
+padding: 6px;
+}
+parent{
+    color:#D88C5A 
+    font-family: Georgia, serif;
+    border:2px solid darkgreen;
+    padding: 20px
+}
+container {
+    border:2px solid navy;
+    color:navy;
+}
+coantainer p{
+    border:initial;
+}
+aside {
+    background-color:#2F2A26 
+    color: #ecfof1;
+    padding: 1rem;
+}
+container p {
+    border: initial;
+}
+nav-link{
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #6B3E26
+    transition: background-color 0.2s, color 0.2s;
+}
+nav-link:hover{
+    background-color: #6B3E26;
+    color:#D88C5A;
+}
+nav-link:focus {
+    outline: 2px solid #6B3E26;
+    outline-offset: 2px;
+}
+nav-link:active {
+    background-color: #6B3E26;
+    color:#D88C5A;
+}
